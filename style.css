@@ -1,0 +1,53 @@
+:root{
+  --portal-bg: #f8fafc;
+  --card-radius: 12px;
+}
+
+/* Page background helper (Tailwind covers most layout) */
+body{
+  background-color: var(--portal-bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Rounded card radius for small custom touches */
+.rounded-xl {
+  border-radius: var(--card-radius) !important;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 10px;
+}
+
+
+.max-w-3\/4{ max-width: 75%; }
+
+/* Header: add comfortable vertical padding and increased gap */
+header{
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+/* Rounded corners for all buttons and button-like inputs */
+button,
+input[type="button"],
+input[type="submit"],
+.btn{
+  border-radius: 0.5rem;
+}
+
+/* Also slightly round text inputs for consistency */
+input[type="text"],
+input[type="search"],
+textarea,
+select{
+  border-radius: 0.375rem;
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <title>AetherMind — AI Workspace</title>
+  </head>
+
+  <body class="min-h-screen bg-slate-50">
+
+    <!-- Top Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+            <div class="flex items-center gap-4">
+              <div class="text-2xl font-bold text-emerald-600">AetherMind</div>
+            <div class="text-sm text-gray-500">AI Workspace</div>
+          </div>
+          <div class="flex items-center gap-3">
+            <button class="text-sm text-gray-600 hover:text-gray-800">Docs</button>
+            <div class="flex items-center gap-2">
+              <span class="hidden sm:inline text-sm text-gray-600">Signed in as Manoranjan</span>
+              <div class="w-9 h-9 bg-emerald-500 text-white rounded-full flex items-center justify-center">M</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+
+        <!-- Sidebar -->
+        <aside class="md:col-span-1">
+          <div class="bg-white rounded-xl shadow p-6">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-emerald-500 text-white rounded-full flex items-center justify-center">M</div>
+              <div>
+                <div class="font-semibold">Manoranjan</div>
+                <div class="text-xs text-gray-500">Administrator</div>
+              </div>
+            </div>
+
+            <nav class="mt-6 space-y-3">
+              <a class="block px-4 py-3 rounded hover:bg-slate-50 text-sm text-gray-700" href="#">Dashboard</a>
+              <a class="block px-4 py-3 rounded hover:bg-slate-50 text-sm text-gray-700" href="#">Messages</a>
+              <a class="block px-4 py-3 rounded hover:bg-slate-50 text-sm text-gray-700" href="#">Settings</a>
+            </nav>
+          </div>
+        </aside>
+
+        <!-- Main -->
+        <section class="md:col-span-3">
+          <div class="bg-white rounded-xl shadow p-8">
+            <div class="flex items-center justify-between mb-6">
+              <h2 class="text-lg font-semibold">Messages</h2>
+              <input type="search" placeholder="Search" class="px-3 py-2 border rounded text-sm" />
+            </div>
+
+            <!-- Chat card (keeps original content styled as a card) -->
+            <div class="rounded-lg border p-6">
+              <div class="flex flex-col h-[520px]">
+                <div class="flex-1 overflow-y-auto space-y-4 mb-4">
+                  <div class="bg-gray-100 text-gray-800 px-5 py-3 rounded-lg text-sm max-w-3/4">
+                    Hi 👋 How are you?
+                  </div>
+
+                  <div class="bg-emerald-500 text-white px-5 py-3 rounded-lg text-sm ml-auto max-w-3/4">
+                    I'm good! What about you?
+                  </div>
+
+                  <div class="bg-gray-100 text-gray-800 px-5 py-3 rounded-lg text-sm max-w-3/4">
+                    Doing great 😄
+                  </div>
+                </div>
+
+                <div class="pt-3 border-t flex gap-3">
+                  <input type="text" placeholder="Type a message..." class="flex-1 px-3 py-2 border rounded text-sm outline-none focus:ring-2 focus:ring-emerald-400" />
+                  <button class="bg-emerald-600 text-white px-5 py-2 rounded hover:bg-emerald-700 transition">Send</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+  </body>
+</html>
